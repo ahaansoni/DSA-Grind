@@ -29,9 +29,10 @@ Each file contains:
 
 ## Progress Log
 
-| Day | Problem        | Approach       | Time         | Space  |
-| --- | -------------- | -------------- | ------------ | ------ |
-| 01  | Group Anagrams | Sort + HashMap | O(n·k log k) | O(n·k) |
+| Day | Problem        | Approach             | Time         | Space  |
+| --- | -------------- | -------------------- | ------------ | ------ |
+| 01  | Group Anagrams | Sort + HashMap       | O(n·k log k) | O(n·k) |
+| 02  | Two Sum        | HashMap (complement) | O(n)         | O(n)   |
 
 ---
 
